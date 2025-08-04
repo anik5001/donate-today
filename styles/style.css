@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+.container {
+  max-width: 1140px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* header styles */
+header {
+  width: 1140px;
+  height: 600px;
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9)),
+    url("../images/donation14.webp");
+  background-repeat: no-repeat;
+  /* text-align: center;
+  align-items: center; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  align-items: center;
+}
+.heading {
+  text-align: center;
+}
+.heading h1 {
+  color: aliceblue;
+}
+
+.donate {
+  text-align: center;
+}
+
+.donate-info {
+}
+.taka {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.taka h3 {
+  width: 135px;
+  height: 123px;
+  font-weight: 700;
+  font-size: 30px;
+  color: rgb(112, 112, 112);
+  border-radius: 5px;
+
+  background: rgb(250, 250, 250);
+  box-shadow: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.select-taka {
+  box-sizing: border-box;
+  border: 2px solid rgb(255, 89, 89);
+  border-radius: 5px;
+
+  background: rgb(230, 64, 64);
+}
+/* donate plan section */
+.donate-plan {
+  text-align: center;
+}
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.card {
+  box-shadow: 2px 2px 2px 2px gainsboro;
+  border-radius: 15px;
+  width: fit-content;
+  padding: 20px;
+}
+
+/*  */
+.banner-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 90px;
+}
+.right-side img {
+  /* max-width: 50%; */
+  max-width: 450px;
+  height: 480px;
+}
